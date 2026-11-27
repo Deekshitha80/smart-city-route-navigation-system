@@ -8,6 +8,7 @@
    GLOBAL
    ========================================================= */
 
+
 * {
     margin: 0;
     padding: 0;
@@ -10345,4 +10346,10 @@ th {
 .register-input-wrapper .toggle-password:focus,
 .register-input-wrapper .toggle-password:hover {
     background: #f0f4ff !important;
+}
+
+.login-container{
+   width: 100%;
+   min-height: 100vh;
+   display: flex;
 }
